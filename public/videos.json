@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "title": "BPSC 72nd Prelims Delay Explained",
+    "youtubeId": "8hly31xKli0",
+    "coins": 50,
+    "category": "BPSC",
+    "difficulty": "Easy",
+    "thumbnail": "",
+    "estimatedTime": 8,
+    "description": "Understand the reasons behind the BPSC 72nd Preliminary Examination delay, what it means for aspirants, and how to use the extra time effectively.",
+    "quiz": [
+      {
+        "question": "What is the primary reason for BPSC exam delays?",
+        "options": ["Administrative issues", "Weather conditions", "Player strikes", "Festival season"],
+        "answer": 0
+      },
+      {
+        "question": "How should aspirants use extra preparation time?",
+        "options": ["Stop studying", "Revise weak topics", "Cancel the exam", "File a petition"],
+        "answer": 1
+      },
+      {
+        "question": "Which body conducts the BPSC exam?",
+        "options": ["UPSC", "Bihar Public Service Commission", "SSC", "Railway Board"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Indian Polity: Fundamental Rights Simplified",
+    "youtubeId": "J6Lqr1xPeFU",
+    "coins": 60,
+    "category": "Polity",
+    "difficulty": "Medium",
+    "thumbnail": "",
+    "estimatedTime": 12,
+    "description": "A clear breakdown of the six Fundamental Rights guaranteed by the Indian Constitution, with real-life examples for each.",
+    "quiz": [
+      {
+        "question": "How many Fundamental Rights are guaranteed by the Indian Constitution?",
+        "options": ["Five", "Six", "Seven", "Eight"],
+        "answer": 1
+      },
+      {
+        "question": "Which Article guarantees the Right to Equality?",
+        "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+        "answer": 0
+      },
+      {
+        "question": "Right to Education falls under which Article?",
+        "options": ["Article 19", "Article 21A", "Article 25", "Article 14"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Modern Indian History: Revolt of 1857",
+    "youtubeId": "q9oR3VFKyKk",
+    "coins": 55,
+    "category": "History",
+    "difficulty": "Medium",
+    "thumbnail": "",
+    "estimatedTime": 10,
+    "description": "Causes, key leaders, and consequences of the Revolt of 1857 — the first war of Indian Independence.",
+    "quiz": [
+      {
+        "question": "The Revolt of 1857 began in which city?",
+        "options": ["Delhi", "Meerut", "Lucknow", "Kanpur"],
+        "answer": 1
+      },
+      {
+        "question": "Who led the revolt from Kanpur?",
+        "options": ["Rani Lakshmibai", "Nana Saheb", "Tantia Tope", "Bahadur Shah"],
+        "answer": 1
+      },
+      {
+        "question": "Which immediate cause sparked the 1857 revolt?",
+        "options": ["Greased cartridges", "Land revenue", "Salt tax", "Education policy"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Geography: Rivers of India Overview",
+    "youtubeId": "3NpP1U9cO2c",
+    "coins": 45,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "thumbnail": "",
+    "estimatedTime": 9,
+    "description": "Major river systems of India — Himalayan and Peninsular — their origins, courses, and economic importance.",
+    "quiz": [
+      {
+        "question": "Which is the longest river in India?",
+        "options": ["Yamuna", "Ganga", "Godavari", "Brahmaputra"],
+        "answer": 1
+      },
+      {
+        "question": "The Ganga originates from which glacier?",
+        "options": ["Siachen", "Gangotri", "Zemu", "Pindari"],
+        "answer": 1
+      },
+      {
+        "question": "Which river is known as the 'Dakshin Ganga'?",
+        "options": ["Krishna", "Kaveri", "Godavari", "Narmada"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Economics: Understanding GDP and Growth",
+    "youtubeId": "rE6nWz1ZrMs",
+    "coins": 70,
+    "category": "Economics",
+    "difficulty": "Hard",
+    "thumbnail": "",
+    "estimatedTime": 14,
+    "description": "What is GDP, how is it calculated, and why does it matter for India's economy? Concepts explained with simple examples.",
+    "quiz": [
+      {
+        "question": "GDP stands for?",
+        "options": ["Gross Domestic Product", "General Domestic Price", "Global Demand Product", "Gross Demand Price"],
+        "answer": 0
+      },
+      {
+        "question": "Which method sums all spending in an economy?",
+        "options": ["Income method", "Expenditure method", "Value-added method", "Production method"],
+        "answer": 1
+      },
+      {
+        "question": "Real GDP differs from nominal GDP because it adjusts for?",
+        "options": ["Population", "Inflation", "Imports", "Taxes"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Science Basics: Laws of Motion",
+    "youtubeId": "kKKM8D-uBi8",
+    "coins": 50,
+    "category": "Science",
+    "difficulty": "Easy",
+    "thumbnail": "",
+    "estimatedTime": 11,
+    "description": "Newton's three laws of motion explained with everyday examples and simple demonstrations.",
+    "quiz": [
+      {
+        "question": "Newton's first law is also called the law of?",
+        "options": ["Acceleration", "Inertia", "Momentum", "Gravity"],
+        "answer": 1
+      },
+      {
+        "question": "Force equals mass times?",
+        "options": ["Velocity", "Acceleration", "Distance", "Time"],
+        "answer": 1
+      },
+      {
+        "question": "For every action there is an equal and opposite?",
+        "options": ["Force", "Reaction", "Energy", "Mass"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Current Affairs: India's Space Missions",
+    "youtubeId": "5f2xQ1ZmJ0c",
+    "coins": 65,
+    "category": "Current Affairs",
+    "difficulty": "Medium",
+    "thumbnail": "",
+    "estimatedTime": 13,
+    "description": "From Chandrayaan to Gaganyaan — a round-up of India's major space missions and their significance.",
+    "quiz": [
+      {
+        "question": "Chandrayaan-3 successfully landed on which part of the Moon?",
+        "options": ["Near side", "Far side", "South Pole", "North Pole"],
+        "answer": 2
+      },
+      {
+        "question": "ISRO's headquarters is located in?",
+        "options": ["Mumbai", "Bengaluru", "Hyderabad", "New Delhi"],
+        "answer": 1
+      },
+      {
+        "question": "Gaganyaan is India's first what?",
+        "options": ["Mars mission", "Manned space mission", "Moon mission", "Satellite launch"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Mathematics: Quadratic Equations Made Easy",
+    "youtubeId": "FnrqBgot3jM",
+    "coins": 55,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "thumbnail": "",
+    "estimatedTime": 10,
+    "description": "Solve quadratic equations using factorisation, completing the square, and the quadratic formula.",
+    "quiz": [
+      {
+        "question": "The standard form of a quadratic equation is?",
+        "options": ["ax + b = 0", "ax² + bx + c = 0", "ax³ + b = 0", "a/b = c"],
+        "answer": 1
+      },
+      {
+        "question": "The discriminant of a quadratic is given by?",
+        "options": ["b² - 4ac", "b² + 4ac", "2a - b", "a² - bc"],
+        "answer": 0
+      },
+      {
+        "question": "If the discriminant is zero, the roots are?",
+        "options": ["Real and distinct", "Real and equal", "Imaginary", "No roots"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Environment: Climate Change Explained",
+    "youtubeId": "G4H1N_yXBiA",
+    "coins": 60,
+    "category": "Environment",
+    "difficulty": "Medium",
+    "thumbnail": "",
+    "estimatedTime": 12,
+    "description": "What causes climate change, its impact on the planet, and the steps individuals and nations can take.",
+    "quiz": [
+      {
+        "question": "Which gas is the primary contributor to global warming?",
+        "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+        "answer": 2
+      },
+      {
+        "question": "The Paris Agreement aims to limit temperature rise to?",
+        "options": ["1°C", "1.5°C", "3°C", "5°C"],
+        "answer": 1
+      },
+      {
+        "question": "Which renewable energy source uses photovoltaic cells?",
+        "options": ["Wind", "Solar", "Tidal", "Geothermal"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Reasoning: Blood Relations Concepts",
+    "youtubeId": "pB6f5xQ1Zk0",
+    "coins": 40,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "thumbnail": "",
+    "estimatedTime": 7,
+    "description": "Master blood relation puzzles — a common reasoning topic in competitive exams — with simple family-tree techniques.",
+    "quiz": [
+      {
+        "question": "A man's father's daughter is his?",
+        "options": ["Sister", "Mother", "Aunt", "Cousin"],
+        "answer": 0
+      },
+      {
+        "question": "My mother's brother's son is my?",
+        "options": ["Brother", "Cousin", "Nephew", "Uncle"],
+        "answer": 1
+      },
+      {
+        "question": "A woman's husband's mother is her?",
+        "options": ["Aunt", "Mother-in-law", "Sister-in-law", "Grandmother"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "English Grammar: Tenses Masterclass",
+    "youtubeId": "xYz0bK1LmNo",
+    "coins": 45,
+    "category": "English",
+    "difficulty": "Easy",
+    "thumbnail": "",
+    "estimatedTime": 9,
+    "description": "All 12 tenses in English grammar explained with timelines, structures, and plenty of examples.",
+    "quiz": [
+      {
+        "question": "Which tense expresses an action happening now?",
+        "options": ["Past simple", "Present continuous", "Future perfect", "Past perfect"],
+        "answer": 1
+      },
+      {
+        "question": "'I had finished' is an example of?",
+        "options": ["Present perfect", "Past perfect", "Future simple", "Present continuous"],
+        "answer": 1
+      },
+      {
+        "question": "How many tenses are there in English grammar?",
+        "options": ["8", "10", "12", "16"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Computer Awareness: Basics of Internet",
+    "youtubeId": "aB1cD2eF3gH4",
+    "coins": 50,
+    "category": "Computer",
+    "difficulty": "Easy",
+    "thumbnail": "",
+    "estimatedTime": 8,
+    "description": "How the internet works — IP addresses, DNS, browsers, and protocols — explained for beginners.",
+    "quiz": [
+      {
+        "question": "What does IP stand for?",
+        "options": ["Internet Protocol", "Internal Process", "Information Path", "Input Port"],
+        "answer": 0
+      },
+      {
+        "question": "Which protocol is used to transfer web pages?",
+        "options": ["FTP", "SMTP", "HTTP", "POP3"],
+        "answer": 2
+      },
+      {
+        "question": "DNS translates domain names into?",
+        "options": ["Email addresses", "IP addresses", "Passwords", "File names"],
+        "answer": 1
+      }
+    ]
+  }
+]
