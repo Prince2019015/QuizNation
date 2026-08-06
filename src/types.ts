@@ -30,7 +30,11 @@ export interface Achievement {
 export interface UserProgress {
   completedVideos: number[];
   completedQuizzes: number[];
-  quizScores: Record<number, { correct: number; total: number }>;
+  // quizScores: Record<number, { correct: number; total: number }>;
+  quizScores: Record<
+    number,
+    { correct: number; total: number; attemptedAt: string }
+  >;
   todayDate: string;
   todayVideos: number;
   todayQuizzes: number;
