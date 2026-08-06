@@ -1051,7 +1051,7 @@ export default function Watch() {
               <Lock size={22} />
             </span>
             <h3 className="mt-3 font-bold text-text">
-              Watch this video completely
+              Watch this video completely then quiz will start
             </h3>
             <p className="mt-1 text-sm text-muted">
               कृपया क्विज़ शुरू करने से पहले इस वीडियो को पूरा देखें।
