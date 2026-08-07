@@ -935,7 +935,9 @@ export default function Watch() {
               id={iframeId}
               key={iframeId}
               className="absolute inset-0 h-full w-full"
-              src={`https://www.youtube.com/embed/${video.youtubeId}?rel=0&enablejsapi=1&autoplay=1`}
+              // src={`https://www.youtube.com/embed/${video.youtubeId}?rel=0&enablejsapi=1&autoplay=1`}
+
+              src={`https://www.youtube.com/embed/${video.youtubeId}?rel=0&enablejsapi=1`}
               title={video.title}
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
